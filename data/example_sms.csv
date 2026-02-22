@@ -1,0 +1,11 @@
+text,label
+"Your payment of $23.45 to ABC Store was successful.",transaction
+"Reminder: Your subscription expires tomorrow.",transaction
+"Get cheap meds now! Click here to buy.",non-transaction
+"Transfer of $500 to John completed.",transaction
+"Win a free phone by entering our contest.",non-transaction
+"Your OTP is 123456. Do not share.",transaction
+"Congrats! You've been selected for a prize.",non-transaction
+"Receipt: You spent $12.99 at Coffee Shop.",transaction
+"Lowest prices on flights this weekend.",non-transaction
+"Invoice 98765: Amount $45.00 paid.",transaction

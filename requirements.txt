@@ -1,0 +1,9 @@
+torch>=1.12.0
+transformers>=4.30.0
+datasets>=2.12.0
+scikit-learn>=1.0
+pandas>=1.3
+numpy>=1.21
+tqdm>=4.64
+joblib>=1.1
+tokenizers>=0.13.2
